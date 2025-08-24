@@ -1,0 +1,7 @@
+POST http://localhost:4000/wa
+Content-Type: application/json
+
+{
+  "number": ["countrycode+phonenum@c.us"],
+  "message": "test1"
+}
